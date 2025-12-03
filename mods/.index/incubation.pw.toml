@@ -1,0 +1,16 @@
+filename = 'incubation-1.21.1-5.0.1.jar'
+name = 'Incubation'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '68c7739924c7341fe0634e0560bcd659345ed2b93b5224082c60a6d83923f2e0fa46fda157c9ec49dcedb03618d14cb577130f99a2076e143b6b025ef96aa9d6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/A4Xrv60A/versions/yLoiGzH1/incubation-1.21.1-5.0.1.jar'
+
+[update.modrinth]
+mod-id = 'A4Xrv60A'
+version = 'yLoiGzH1'

@@ -1,0 +1,16 @@
+filename = 'Create Quality of Life-1.21.1-1.6.2.jar'
+name = 'Create: Quality of Life'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '71ec668680ca533dde18dd8eca18e793edaa232ca1b5c35e343d68fcbbac4c97eca1265ccf187108511595d3beb39ed1344c068f597477c1fdb54381ad9a34e2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/hezpkOYP/versions/lmxRNvoP/Create Quality of Life-1.21.1-1.6.2.jar'
+
+[update.modrinth]
+mod-id = 'hezpkOYP'
+version = 'lmxRNvoP'

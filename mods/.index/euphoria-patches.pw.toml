@@ -1,0 +1,30 @@
+filename = 'EuphoriaPatcher-1.7.8-r5.6.1-neoforge.jar'
+name = 'Euphoria Patches'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.10',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9'
+]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'ac41967dfc942d2f53f3ab0c8a832fa24ba770834437b438c4758005cfcbee3b78ea2ebc44a75b2f26831ab36ea19fbe9adb459e172b873f42f421bd32f2a339'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4H6sumDB/versions/ZJvpKsmV/EuphoriaPatcher-1.7.8-r5.6.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = '4H6sumDB'
+version = 'ZJvpKsmV'

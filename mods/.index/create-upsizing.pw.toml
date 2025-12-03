@@ -1,0 +1,16 @@
+filename = 'upsizing-1.2.0.jar'
+name = 'Create: Upsizing'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '8f49f71da584adced52476c27e831cef1c262d8466a3ce78320161e72618f7f3ff4dc8675392b7e61ea7fe9100fa699fd40a1056666f671da930416fe35d503a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fTBynauq/versions/5YhLaqoi/upsizing-1.2.0.jar'
+
+[update.modrinth]
+mod-id = 'fTBynauq'
+version = '5YhLaqoi'

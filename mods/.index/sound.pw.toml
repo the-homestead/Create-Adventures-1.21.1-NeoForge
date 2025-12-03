@@ -1,0 +1,16 @@
+filename = 'sounds-2.4.17+lts+1.21.1-neoforge.jar'
+name = 'Sounds'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'f2f5f6c8b38a5c608537113c98491144c316b5875bbcfcd83f419511ceaba659b1fde06a4a89f29decc86b3b6d40d98cb8a0fda4b991b8fff93856dd72c3ca8b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ZouiUX7t/versions/TIlzr9Zf/sounds-2.4.17%2Blts%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'ZouiUX7t'
+version = 'TIlzr9Zf'

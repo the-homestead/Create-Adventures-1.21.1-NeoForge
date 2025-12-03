@@ -1,0 +1,16 @@
+filename = 'supplemental_patches-0.7.0-beta.jar'
+name = 'Supplemental Patches'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = '3a2ceebbc5beb01d9aa051bae881aa273c7c802d74cec3a0fa34b82c6e0b8c3ea37f8b91ebd7ddc6e481bb853d1ca47b6760bda0a19562b909bde835ab52677b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/7G5M8xtj/versions/CQvekMzL/supplemental_patches-0.7.0-beta.jar'
+
+[update.modrinth]
+mod-id = '7G5M8xtj'
+version = 'CQvekMzL'

@@ -1,0 +1,16 @@
+filename = 'open_sesame-neoforge-1.21-1.0.2.jar'
+name = 'Open Sesame'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '85d901a277846fe7bcda3f280d0508e9e2f2b5fe7f5d9eff6c53b3349c5fca914f8b8933369a9acce6682937d73b632fe2c045eb5a079b44431730fed1018a82'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/u40fRXlK/versions/8eYPTxBs/open_sesame-neoforge-1.21-1.0.2.jar'
+
+[update.modrinth]
+mod-id = 'u40fRXlK'
+version = '8eYPTxBs'

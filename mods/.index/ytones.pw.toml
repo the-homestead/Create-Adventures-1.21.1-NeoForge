@@ -1,0 +1,16 @@
+filename = 'Ytones-v21.1.1-1.21.1-NeoForge.jar'
+name = 'Ytones'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'cfe07c1ccab55dba7f780780b0efa891b2021545b1d811c22f238183a79c37df50faa64bc02c050b8f0a8a05daf26de9931924bbe6ea7d5507dc99500c73bb2e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/wTFALvR2/versions/GRcaWOfO/Ytones-v21.1.1-1.21.1-NeoForge.jar'
+
+[update.modrinth]
+mod-id = 'wTFALvR2'
+version = 'GRcaWOfO'

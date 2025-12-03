@@ -1,0 +1,45 @@
+{
+  "logEvents": "NONE", //Setting this to "INFO" will change ALL messages logged into a format useful to configure this mod (see below)
+  "rules": [ // Array of rules. If a rule matches, the message will not be logged
+    {
+      "level": [ // Array of levels. These are combined by AND within a rule.
+        {
+          "relation": "EQUAL", // Relation (Supports EQUAL, NOT_EQUAL, GREATER_THAN, etc.)
+          "value": "ERROR" // Value must be a valid level
+        }
+      ],
+      "loggerName": [ // Array of logger names
+        {
+          "relation": "MATCH", // Relation
+          "value": "net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener" // Class
+        },
+        {
+          "relation": "MATCH",
+          "value": "net.minecraft.client.renderer.texture.atlas.SpriteResourceLoader"
+        }
+      ],
+      "formatMessage": [ // The message with formatting not applied (with the placeholders instead of values)
+        {
+          "relation": "MATCH",
+          "value": "Couldn't parse data file {} from {}"
+        }
+      ],
+      "parameterClasses": [ // Types of parameters/placeholders
+        {
+          "0": { // First placeholder
+            "relation": "MATCH",
+            "value": "net.minecraft.resources.ResourceLocation"
+          },
+          "1": { // Second placeholder
+            "relation": "MATCH",
+            "value": "net.minecraft.resources.ResourceLocation"
+          },
+          "2": { // Etc.
+            "relation": "MATCH",
+            "value": "com.google.gson.JsonParseException"
+          }
+        }
+      ]
+    }
+  ]
+}

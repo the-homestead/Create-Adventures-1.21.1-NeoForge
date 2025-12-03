@@ -1,0 +1,16 @@
+filename = 'Cocktails-Delight-1.21.1-NeoForge-1.0.4.jar'
+name = 'Cocktails Delight'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '6181b569faf9d0702e18c74097cfa165f452c0f6fcc6d37ea78b3d06b78544b8f250d3330c011cea1fa80ba7e9dfd72127068423a6323d26100db8cf6112924e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/hzcliQdE/versions/p47IcsML/Cocktails-Delight-1.21.1-NeoForge-1.0.4.jar'
+
+[update.modrinth]
+mod-id = 'hzcliQdE'
+version = 'p47IcsML'

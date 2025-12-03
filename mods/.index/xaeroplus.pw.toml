@@ -1,0 +1,16 @@
+filename = 'XaeroPlus-2.29.1+neoforge-1.21.1-WM1.39.12-MM25.2.10.jar'
+name = 'XaeroPlus'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'e321d6075d161742cea1760b386e296bff3973f1e4ac2a1f07579934fd97db8bda04ae57126587692f89be692a697a6988fc1f68f2a87568b15558d35bd478a7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/EnPUzSTg/versions/kVEyDBWe/XaeroPlus-2.29.1%2Bneoforge-1.21.1-WM1.39.12-MM25.2.10.jar'
+
+[update.modrinth]
+mod-id = 'EnPUzSTg'
+version = 'kVEyDBWe'

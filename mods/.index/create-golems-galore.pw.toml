@@ -1,0 +1,16 @@
+filename = 'creategolemsgalore-0.2.0.jar'
+name = 'Create: Golems Galore'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '80201f8a81d881163d03fe616e36f89ffb54b8cb0dcef3ede9d786b9820509d1beb5a39e648cc447c91a1f0cf15f32bd59afa60b4396c3b3fefcc5afec3db60a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kLUAiilr/versions/olPIahHJ/creategolemsgalore-0.2.0.jar'
+
+[update.modrinth]
+mod-id = 'kLUAiilr'
+version = 'olPIahHJ'

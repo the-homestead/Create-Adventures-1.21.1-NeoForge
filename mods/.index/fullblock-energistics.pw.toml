@@ -1,0 +1,16 @@
+filename = 'fulleng-2.3.2.jar'
+name = 'Fullblock Energistics'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'c843a6f3b5ddccac80851bab3d827c6332414eadaa28852d6cfc701cd3ede981512fc0260859ed8d5a3f96a9392bdfbfb5d2c48d96fac24dfcf384be456711ba'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/24BlI6Ao/versions/P07H5h3F/fulleng-2.3.2.jar'
+
+[update.modrinth]
+mod-id = '24BlI6Ao'
+version = 'P07H5h3F'

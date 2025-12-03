@@ -1,0 +1,16 @@
+filename = 'farmingforblockheads-neoforge-1.21.1-21.1.10.jar'
+name = 'Farming for Blockheads'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'aaf422b189c1fb3262c4d1c58240ce4472aac8610c56408c5e3e78cad6984406d39a2528969b66d2cc414918203fa378e3828502a7138a0dbadcb512c92fb64a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4WJZr8JU/versions/RKHOUl83/farmingforblockheads-neoforge-1.21.1-21.1.10.jar'
+
+[update.modrinth]
+mod-id = '4WJZr8JU'
+version = 'RKHOUl83'

@@ -1,0 +1,16 @@
+filename = 'farmersknives-neoforge-1.21.1-4.0.4.jar'
+name = "Farmer's Knives"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '6bd964c2e2d3e429314f04dfe7ca936c9613124e03ffbcd037640e61d9faceac494473b44e3c4eb03483f9246dce39a2abfa4e52544167235f27247c1b18f2e0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/uc3VdfLM/versions/sgDaqbL0/farmersknives-neoforge-1.21.1-4.0.4.jar'
+
+[update.modrinth]
+mod-id = 'uc3VdfLM'
+version = 'sgDaqbL0'

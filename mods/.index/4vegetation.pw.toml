@@ -1,0 +1,16 @@
+filename = 'eidoplants-1.0.0.jar'
+name = 'Better Trees ( Eido-Flora )'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.10', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '6552c391838c4ee6980933b64fae11ed97c821244d621ddf69f4a97f35c4a42fc7838f97769ecc6b11318a95208c4ce7846b26e3110a1815bc45600d3edba973'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/alWraDWm/versions/Im1SOS47/eidoplants-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'alWraDWm'
+version = 'Im1SOS47'

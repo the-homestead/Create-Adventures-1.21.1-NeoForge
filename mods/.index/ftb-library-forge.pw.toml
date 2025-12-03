@@ -1,0 +1,16 @@
+filename = 'ftb-library-neoforge-2101.1.28.jar'
+name = 'FTB Library (Forge)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'de7e0fb584de4915cbab0019275adb746a7d85c0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7260617
+project-id = 404465

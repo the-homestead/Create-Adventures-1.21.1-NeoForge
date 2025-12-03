@@ -1,0 +1,16 @@
+filename = 'Seasonal Integration-v1.2.3-Mc1.21.1+.jar'
+name = 'Seasonal Integration'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.10', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'bdca8ce3afbc71073d27e102700fc1f4300ebe8b834312c5fa46164863a09c57c95dbf70d0d8257516c93e34fd370118c62d275c8e62c1712f9de4bf5399250c'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/w3gipv9f/versions/WPAefQYO/Seasonal Integration-v1.2.3-Mc1.21.1%2B.jar'
+
+[update.modrinth]
+mod-id = 'w3gipv9f'
+version = 'WPAefQYO'

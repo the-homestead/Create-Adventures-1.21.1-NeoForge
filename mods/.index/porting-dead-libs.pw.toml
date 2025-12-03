@@ -1,0 +1,16 @@
+filename = 'portingdeadlibs-1.1.8-1.21.1.jar'
+name = 'Porting Dead Libs'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'b3feefbafc46c187bd03c3e80f2f5871582a75c69ce24c0f1b742c559185ce25255c0e92a908b1170fe8fd3cd9f8288189af7cc22cbeed914f3f96d88d2e7dee'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fKkUaEuN/versions/sBoHobf5/portingdeadlibs-1.1.8-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'fKkUaEuN'
+version = 'sBoHobf5'

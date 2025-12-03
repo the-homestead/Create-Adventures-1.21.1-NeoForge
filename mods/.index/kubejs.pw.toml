@@ -1,0 +1,16 @@
+filename = 'kubejs-neoforge-2101.7.2-build.321.jar'
+name = 'KubeJS'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = 'ade5118b9235b20ed2cad2e6b627cefb1565ae64863e879fff0393574d7af7402c3470fd01bd1f854dda87ef9130e80111c1d11cc678f7e6048725b337af17f6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/umyGl7zF/versions/f6Gtvr5k/kubejs-neoforge-2101.7.2-build.321.jar'
+
+[update.modrinth]
+mod-id = 'umyGl7zF'
+version = 'f6Gtvr5k'

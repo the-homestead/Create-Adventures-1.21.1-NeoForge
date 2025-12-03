@@ -1,0 +1,16 @@
+filename = 'Lookin-Sharp-neoforge-1.0.3.jar'
+name = "Lookin' sharp"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '913ac59bceed721ad42144b8136f63cb60d3c6c697799a6eb24c24c6d7b4ac87ead41fb158dbb7a5e8fe2f22242510e6548a6e21cb78d2247fefcc4ffdf46612'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/RLMXoOXH/versions/zPsrER9u/Lookin-Sharp-neoforge-1.0.3.jar'
+
+[update.modrinth]
+mod-id = 'RLMXoOXH'
+version = 'zPsrER9u'

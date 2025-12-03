@@ -1,0 +1,16 @@
+filename = 'neoforge_1_21_1_pplus_1310_13112025_rr.jar'
+name = 'Plushy+'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'a987485869c6370ef483327020f93189452dcee3c4f56603be6d1e5f0faa1f6deb5923a10c85dee009b3b287ee86a9b5892215b022f67c0559dc081245d52fc7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/HengYWny/versions/90wPAzpE/neoforge_1_21_1_pplus_1310_13112025_rr.jar'
+
+[update.modrinth]
+mod-id = 'HengYWny'
+version = '90wPAzpE'

@@ -1,0 +1,16 @@
+filename = 'sophisticatedsorter-1.0.5-hotfix.jar'
+name = 'Sophisticated Sorter'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.10', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '8ad60faa58bfac2964ae769f534aa45748290d0b06e3f4055e6e6e272e783e934814c4cb4000711e1f8ac4dfd120bbbef9415b9f14cf15306604e6f2a72ec47d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/2LPywrDb/versions/KKa4zANi/sophisticatedsorter-1.0.5-hotfix.jar'
+
+[update.modrinth]
+mod-id = '2LPywrDb'
+version = 'KKa4zANi'

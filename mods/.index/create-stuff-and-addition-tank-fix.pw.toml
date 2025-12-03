@@ -1,0 +1,16 @@
+filename = 'createsa_tank_fix-1.2.jar'
+name = "Create: Stuff 'N Additions - Tank Fix (Spout, Curios & Upgrade)"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '44b04bd9a1c725b04a1f3abe8e2cacafb1a395af8a3bef74e07e9a87964668df3b8ce1a311ef7a9a09c9ed102ff5a65ac3215fb54b51a3a16a11089db1abde0e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LANuxfjR/versions/znMZKTGR/createsa_tank_fix-1.2.jar'
+
+[update.modrinth]
+mod-id = 'LANuxfjR'
+version = 'znMZKTGR'

@@ -1,0 +1,26 @@
+{
+  "logbegone": {
+    "phrases": [
+      "Disconnecting VANILLA connection attempt",
+      "Channels ",
+      "net.minecraft.client.renderer.texture.atlas.SpriteResourceLoader",
+      "net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener",
+      "Couldn't parse data file {} from {}",
+      "Unable to load modelL ",
+      "Failed to load block model: ",
+      "Failed to load item model: ",
+      "[minecraft/PathPackResources]: Invalid path minecraft:optifine/ctm"
+    ],
+    "regex": [
+      "Disconnecting VANILLA connection attempt",
+      "Channels ",
+      "net.minecraft.client.renderer.texture.atlas.SpriteResourceLoader",
+      "net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener",
+      "Couldn't parse data file {} from {}",
+      "Unable to load modelL ",
+      "Failed to load block model: ",
+      "Failed to load item model: ",
+      "[minecraft/PathPackResources]: Invalid path minecraft:optifine/ctm"
+    ]
+  }
+}

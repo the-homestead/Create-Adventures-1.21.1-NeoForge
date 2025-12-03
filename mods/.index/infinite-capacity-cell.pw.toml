@@ -1,0 +1,16 @@
+filename = 'InfiniteCapacityCell-1.21.1-0.4.0.jar'
+name = 'Infinite Capacity Cell'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '98a6b19c77b82cde302596d40473ae20fc9c50d1143dd7789ca89f319c95ebbd0ea9548d22d0098e06da689d5ff2141aba1ad49d6d8253ce3a1850242e6b32dd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ESPqQrrF/versions/jloMWN6S/InfiniteCapacityCell-1.21.1-0.4.0.jar'
+
+[update.modrinth]
+mod-id = 'ESPqQrrF'
+version = 'jloMWN6S'

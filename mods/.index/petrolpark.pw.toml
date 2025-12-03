@@ -1,0 +1,16 @@
+filename = 'petrolpark-1.21.1-1.4.23.jar'
+name = "Petrolpark's Library"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = '4ef244006c0f629d6f053832e935dd43b8bc9323e7d99cd0eaf8e1104385e4ad56904fb1a90200cabd2a613c6dc81b40dd6ef3bd221bb1629e5d2875f215e3bc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ik2WZkTZ/versions/A3GgmAJe/petrolpark-1.21.1-1.4.23.jar'
+
+[update.modrinth]
+mod-id = 'ik2WZkTZ'
+version = 'A3GgmAJe'

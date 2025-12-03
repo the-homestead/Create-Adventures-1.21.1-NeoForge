@@ -1,0 +1,16 @@
+filename = 'omni-1.1.jar'
+name = 'Omnidirectional Movement'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.20.6', '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '5eb5682c41e84120a7a28889823f05de3c285c736bf4a7bc80d7e6e81c56f3aea7bc24b7a1847002549367b3d828d3401116fc397a5a89d0bba40abaa2d67102'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/FK8ma0OQ/versions/v1MQUcsJ/omni-1.1.jar'
+
+[update.modrinth]
+mod-id = 'FK8ma0OQ'
+version = 'v1MQUcsJ'

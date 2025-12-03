@@ -1,0 +1,16 @@
+filename = 'immersiveoverlays-1.4.5+1.21.1-neoforge.jar'
+name = 'Immersive Overlays'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '9f7579563926f049f1232587a66c7f656f0dc0321628d756bd7626f0b6edd777428b2bbf58883e2814f883beb16920e7f0cf337edbeb688833e3516a2a138a31'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/PKoLkD98/versions/yRQ5meSW/immersiveoverlays-1.4.5%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'PKoLkD98'
+version = 'yRQ5meSW'

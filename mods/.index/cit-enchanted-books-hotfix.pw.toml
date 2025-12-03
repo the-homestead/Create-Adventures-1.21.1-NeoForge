@@ -1,0 +1,16 @@
+filename = 'cithotfix-1.21.1-neoforge-1.2.jar'
+name = 'CIT: Hotfix for Enchanted Books'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '6d981d9336eff131922c003909c4b3cb3d3be4f1d5da6729fcf5a4acdcdcc2d50dfe8fe296aca7692b83799bb0678109a8bafb21b9b34d85d2d6ce25084d43b0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MTt789wo/versions/3Nelyqt5/cithotfix-1.21.1-neoforge-1.2.jar'
+
+[update.modrinth]
+mod-id = 'MTt789wo'
+version = '3Nelyqt5'

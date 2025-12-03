@@ -1,0 +1,16 @@
+filename = 'fxntstorage-1.1.6+mc-1.21.1-neoforge.jar'
+name = 'Create: Storage [Neo/Forge]'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '21db2e8e7ee2007612fb592f2c11ad69dc2e365dff7176e42639328dc3d2431a8f8be752e21907a57e25f26d053896c69f8c1922d77a112933ed147f67977a19'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/h6BAXuvn/versions/hvL36DQD/fxntstorage-1.1.6%2Bmc-1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'h6BAXuvn'
+version = 'hvL36DQD'

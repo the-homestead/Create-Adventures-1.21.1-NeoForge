@@ -1,0 +1,16 @@
+filename = 'extendedae_plus-1.21.1-1.4.4.jar'
+name = 'ExtendedAE-Plus'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '1df17887c5ba5e662769b795cfb4a89a93f1f1663285b61deced0baddf71d20c0552361dc742f210dc9851d0cd02fbb85e0b4582556eb292b40d419eaded0b2d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/xr109llC/versions/CpncCAVo/extendedae_plus-1.21.1-1.4.4.jar'
+
+[update.modrinth]
+mod-id = 'xr109llC'
+version = 'CpncCAVo'

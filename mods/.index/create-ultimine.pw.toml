@@ -1,0 +1,16 @@
+filename = 'createultimine-1.21.1-neoforge-1.2.2.jar'
+name = 'Create Ultimine'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'c383eccf8cd78e2ac297a51c960b7bd128e69eb5d29a76115a6a572908ff652668d33cc5a602d59177ee8823e1ae936ebc2735e77daeda34134ddb9bbf1d7435'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/vUE54e5E/versions/ekjjDn0d/createultimine-1.21.1-neoforge-1.2.2.jar'
+
+[update.modrinth]
+mod-id = 'vUE54e5E'
+version = 'ekjjDn0d'

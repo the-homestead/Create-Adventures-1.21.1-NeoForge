@@ -1,0 +1,6 @@
+# How many mining operations a miner mk1 can complete in one hour
+# at 256 RPM, with one deposit block claimed, and no deposit multipliers.
+minerMk1Speed = 45.0
+# How many mining operations a miner mk2 can complete in one hour
+# at 256 RPM, with one deposit block claimed, and no deposit multipliers.
+minerMk2Speed = 45.0

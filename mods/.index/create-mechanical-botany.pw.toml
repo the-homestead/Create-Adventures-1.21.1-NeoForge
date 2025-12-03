@@ -1,0 +1,16 @@
+filename = 'mechanical_botany-1.0.7+1.21.1-neoforged.jar'
+name = 'Create: Mechanical Botany'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '6e7ece5306b9f3ca9379dd751f4851440122b2c272e616b8cef1d42a138872272354c24953ca72e54baedb23e92f24c3a2a239383ee7f90e9b4175ce731b12d6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ZDmMjKj7/versions/2paq2FkX/mechanical_botany-1.0.7%2B1.21.1-neoforged.jar'
+
+[update.modrinth]
+mod-id = 'ZDmMjKj7'
+version = '2paq2FkX'

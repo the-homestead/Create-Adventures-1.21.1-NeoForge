@@ -1,0 +1,16 @@
+filename = 'createsifter-1.21.1-2.2.0.jar'
+name = 'Create Sifting'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = '15506b1a7b5e715e67dde40d2903f79d86502d06f910408bca8c4fc4e614f0b706131d379ed416a9fa164d528dc4357a39fa89a5dbd883238fb4b5837cc71eea'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/r018adCw/versions/wltLQmj3/createsifter-1.21.1-2.2.0.jar'
+
+[update.modrinth]
+mod-id = 'r018adCw'
+version = 'wltLQmj3'

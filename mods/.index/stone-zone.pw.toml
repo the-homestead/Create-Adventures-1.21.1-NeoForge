@@ -1,0 +1,16 @@
+filename = 'stonezone-1.21-2.11.5-neoforge.jar'
+name = 'Every Compat (Stone Zone)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'd0f315dacc2b6078585fd5503e0b98be37ee529ad9fb32f0090a61a5f4259b1b28639660d616c2ba38158150ac0f1575484bb18848c8337470af098ddefc662f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/uYwn8IP5/versions/Cr178Fdd/stonezone-1.21-2.11.5-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'uYwn8IP5'
+version = 'Cr178Fdd'

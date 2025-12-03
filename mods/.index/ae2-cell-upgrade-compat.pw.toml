@@ -1,0 +1,16 @@
+filename = 'ae2cuc-1.0.0.jar'
+name = 'AE2 : Cell Upgrade Compat'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'e3d5e9f480a582a28a2bb5ce1596aa0b0c1d0ffd'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7051778
+project-id = 1356635

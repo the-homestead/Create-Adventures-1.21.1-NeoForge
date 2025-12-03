@@ -1,0 +1,16 @@
+filename = 'cmpackagecouriers-1.6.0.jar'
+name = 'Create More: Package Couriers'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'cd9ea2d4000045ae1bf0fec6c8848030bf0086b264557f3d507bfee6a04d9300f8ba005214013216857c263801058e873bdb44e3a94fe6bbf0c21304b7c4ecc2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/GRqrodjM/versions/7FmIedS3/cmpackagecouriers-1.6.0.jar'
+
+[update.modrinth]
+mod-id = 'GRqrodjM'
+version = '7FmIedS3'

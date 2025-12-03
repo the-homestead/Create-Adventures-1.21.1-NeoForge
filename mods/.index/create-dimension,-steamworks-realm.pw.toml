@@ -1,0 +1,16 @@
+filename = 'create_dimension-1.0.4.jar'
+name = 'Create: Dimension, Steamworks Realm'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'cb52bb48738b6e5ec918b7c28bfc27c3c6f74d899dd82e95962f3ba825efdafb7e04aae0882964052368502333aa56e5de5c6da1cb181d063ae4b2769fdc2d5d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/yHADpDIL/versions/2LzO4V0s/create_dimension-1.0.4.jar'
+
+[update.modrinth]
+mod-id = 'yHADpDIL'
+version = '2LzO4V0s'

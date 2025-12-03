@@ -1,0 +1,16 @@
+filename = 'bigger_ae2-1.21.1-1.4.8.jar'
+name = 'Bigger AE2'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'e30940aa63b5b8390b53264449066912bdebca1642d0b58d7e0a9a04b51dce52fb3e148bb228cbf3c9f608ddcf42be4eb35054b0d4494336b169c695ff8fb210'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/tHmKhHkk/versions/sE5JSHQL/bigger_ae2-1.21.1-1.4.8.jar'
+
+[update.modrinth]
+mod-id = 'tHmKhHkk'
+version = 'sE5JSHQL'

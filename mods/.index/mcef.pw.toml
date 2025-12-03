@@ -1,0 +1,16 @@
+filename = 'mcef-neoforge-2.1.6-1.21.1.jar'
+name = 'MCEF (Minecraft Chromium Embedded Framework)'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '8b45e271ca3b40dd714a2e6389ac460cff476b85b5cc7b57993f0cf0e0c0727d99768757c7ec0ab10600ccc75cb7e95f603c2b3fe77a9bb6c9492da4cb857ccb'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/TObQ0HxZ/versions/euXLgkSB/mcef-neoforge-2.1.6-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'TObQ0HxZ'
+version = 'euXLgkSB'

@@ -1,0 +1,20 @@
+type = user_variables
+
+variable {
+  name = mp_plays
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = sp_plays
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = last_join
+  value = 
+  reset_on_launch = false
+}
+

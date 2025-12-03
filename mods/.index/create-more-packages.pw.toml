@@ -1,0 +1,16 @@
+filename = 'ccomunityboxes-2.2-neoForge-1.21.1.jar'
+name = 'Create more packages'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '143379cae658faa8ce5d6dbf1d24ed84abec1431652d9359a8553b367319201fbbcd3f3dd3809e39f73aa4cca14016fe8c99a6a2443cee3a241d1e413dad6eac'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/QQo0QybO/versions/F6a3uv3q/ccomunityboxes-2.2-neoForge-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'QQo0QybO'
+version = 'F6a3uv3q'

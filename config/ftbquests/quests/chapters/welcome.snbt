@@ -1,0 +1,22 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: "62C0C7CA20C1FD12"
+	id: "7933BA42FEC2BCC5"
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "0722FDD20866D1EE"
+		tasks: [{
+			dimension: "minecraft:overworld"
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "71685D0800658197"
+			type: "dimension"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

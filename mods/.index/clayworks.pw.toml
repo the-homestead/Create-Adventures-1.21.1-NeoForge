@@ -1,0 +1,16 @@
+filename = 'clayworks-1.21.1-4.0.2.jar'
+name = 'Clayworks'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '6dace5192da35a458c94d04981a9753abd881e773e28fff51ad0b2dcb6b55961ca65b87b06acc53d864502c93fc0be0b18d87a124a08d6817b1e62eb77724f21'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1iicrEO3/versions/LJJ7DbJJ/clayworks-1.21.1-4.0.2.jar'
+
+[update.modrinth]
+mod-id = '1iicrEO3'
+version = 'LJJ7DbJJ'

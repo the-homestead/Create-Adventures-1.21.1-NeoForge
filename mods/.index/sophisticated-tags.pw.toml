@@ -1,0 +1,16 @@
+filename = 'sophisticated_tags-1.21.1-1.0.0.jar'
+name = 'Sophisticated Tags'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.10', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '37c35e238a416098c3daa5e02d0be0fd41d0af55daa06d6a9765da99a6c5530434cdb721c8ff7da4466c9b4fb7c783591003ea3de4257a5c18d42f2de7e9fec8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/tfjeDeus/versions/XCplFZQ6/sophisticated_tags-1.21.1-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'tfjeDeus'
+version = 'XCplFZQ6'

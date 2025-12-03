@@ -1,0 +1,16 @@
+filename = '[neoforge]ctov-3.6.0b.jar'
+name = "ChoiceTheorem's Overhauled Village"
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.10', '1.21.9' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'f98601e1545171eec10e17ebcc52be382fd18edc88f3704a80175a19a59bbe6cc1dcfcdd4ff6379832356248358fc916840390775d6146c7c0b90ca1a0821d41'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fgmhI8kH/versions/OpwX8BXt/%5Bneoforge%5Dctov-3.6.0b.jar'
+
+[update.modrinth]
+mod-id = 'fgmhI8kH'
+version = 'OpwX8BXt'

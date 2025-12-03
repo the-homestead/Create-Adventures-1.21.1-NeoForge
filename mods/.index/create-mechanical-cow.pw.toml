@@ -1,0 +1,16 @@
+filename = 'mechanical_cow-1.21.1-1.2.0-6.0.8.jar'
+name = 'Create Mechanical Cow'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '5569166b09fc2e5b449d4bd8608b336a323e012c0de25b64086405723934c6561f4c69132883113518b2769fbc8c6eb5a2fd614ed25b2f76265588f7fefe8b93'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/zRNN7mYy/versions/ZW17rGas/mechanical_cow-1.21.1-1.2.0-6.0.8.jar'
+
+[update.modrinth]
+mod-id = 'zRNN7mYy'
+version = 'ZW17rGas'

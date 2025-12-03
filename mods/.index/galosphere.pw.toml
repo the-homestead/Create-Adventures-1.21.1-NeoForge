@@ -1,0 +1,16 @@
+filename = 'Galosphere-1.21.1-1.5.1-NeoForge.jar'
+name = 'Galosphere'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'd98f429f63db8e1450b84843c04faace7f79d23539d3ce90b70871b6fc0d2ef3fd807a480f5bbe28cace7626034ce39dd09bf6e16caa1aff802eb6e4c1aa1d8e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Kn7xyQ1v/versions/xpUUhngR/Galosphere-1.21.1-1.5.1-NeoForge.jar'
+
+[update.modrinth]
+mod-id = 'Kn7xyQ1v'
+version = 'xpUUhngR'

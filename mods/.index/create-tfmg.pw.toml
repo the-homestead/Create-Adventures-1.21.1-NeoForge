@@ -1,0 +1,16 @@
+filename = 'tfmg-1.1.0e.jar'
+name = 'Create: The Factory Must Grow'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '7fd35aadfcc33a1fc92c6b6427f069797b5240c360fe50fef7979ef64f66734485ab16f5665201850e11bd33e03be8743c8beaa37c3febe139495ff628779d1d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/USgVjXsk/versions/Rl2zoLXU/tfmg-1.1.0e.jar'
+
+[update.modrinth]
+mod-id = 'USgVjXsk'
+version = 'Rl2zoLXU'

@@ -1,0 +1,16 @@
+filename = 'Choups Drakvyrn Mod (v3.0.1) for 1.21.1.jar'
+name = "Choup's Drakvyrn Mod"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '2de91404e1c0dfdce80280aef02f2415d54cc5bd35e830af04119bb2cfdfd23ba1f08d72a45d1fa031028d7747b3768069c5851e6150dca089d56eca8b200ca1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/NvdzrQE6/versions/vvvecXNg/Choups Drakvyrn Mod %28v3.0.1%29 for 1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'NvdzrQE6'
+version = 'vvvecXNg'

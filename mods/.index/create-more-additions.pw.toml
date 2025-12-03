@@ -1,0 +1,16 @@
+filename = 'create_more_additions-1.6.5-neoforge-1.21.1.jar'
+name = 'Create: Crafts & (More) Additions'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '3dcd806a2817017773bdf2d7d800045d0a249f444ba7c6a467cbd84277651005ca46cf042fe9409f0f28dce9760c18ea4b05d9ad6b405d7c72049bf1f8fe6872'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ib8iIkX3/versions/BsN3CENq/create_more_additions-1.6.5-neoforge-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'ib8iIkX3'
+version = 'BsN3CENq'

@@ -1,0 +1,16 @@
+filename = 'ironbookshelves-1.21.1-1.4.11-neoforge.jar'
+name = 'Iron Bookshelves'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '8fed1a4cbba1626d7cb8ac7abc227e899cc6e2b776a25361bfa9b5fcaa26377263a9bdf158f2748f9dabd522856c0adfb86e7eb54f519a810d763d489e6e268d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/QmCOBeSP/versions/ROkjV5oc/ironbookshelves-1.21.1-1.4.11-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'QmCOBeSP'
+version = 'ROkjV5oc'

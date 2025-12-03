@@ -1,0 +1,16 @@
+filename = 'ezvcsurvival-neoforge-1.21.1-2.0.0-beta.jar'
+name = 'Voiceless Survival'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = 'dd93c4f7849f78a07d5a7e4a7b842f5cd6feef7be12d9ac22ce50ecd750088c91e668d79e89dce0902968079df1a03132a0cf16d34661b139c1a42e7706313e5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/JJ3q7W2X/versions/cKGuDRv9/ezvcsurvival-neoforge-1.21.1-2.0.0-beta.jar'
+
+[update.modrinth]
+mod-id = 'JJ3q7W2X'
+version = 'cKGuDRv9'

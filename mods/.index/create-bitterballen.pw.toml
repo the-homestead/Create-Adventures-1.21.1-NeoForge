@@ -1,0 +1,16 @@
+filename = 'createbicbit-forge-1.21.1-1.0.2.jar'
+name = 'Create: Bitterballen'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '0e1b293832c3f85b11b941b51ed33d2078cd26e4524b476d96d80670c6da4021e365b8abdf517e86be4dd6566ac116d6dca5c27df4638a9dc21718da630eb5d5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/16DuAG4k/versions/cOsx5XPO/createbicbit-forge-1.21.1-1.0.2.jar'
+
+[update.modrinth]
+mod-id = '16DuAG4k'
+version = 'cOsx5XPO'

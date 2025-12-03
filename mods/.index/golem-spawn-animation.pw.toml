@@ -1,0 +1,16 @@
+filename = 'golem_spawn_animation-1.1-neoforge-1.21.1.jar'
+name = 'Golem Spawn Animation'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'e7562d79bcb954948eb4b6dc445af3fe74cb9344f5ac76914a569e4c6cdcc139d40529edc75c18ecf0a973b2eaa3f8adefd9fd8a624b3b2fa3f0ae26ef9feb63'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1FoZ14MZ/versions/ooarhc7F/golem_spawn_animation-1.1-neoforge-1.21.1.jar'
+
+[update.modrinth]
+mod-id = '1FoZ14MZ'
+version = 'ooarhc7F'

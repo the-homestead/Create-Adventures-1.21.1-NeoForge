@@ -1,0 +1,17 @@
+
+.probe
+saves
+XaeroWaypoints_BACKUP240807
+xaero
+logs
+crash-reports
+cache
+mods/mcef-cache
+mods/mcef-libraries
+ESM
+fancymenu_data
+dynamic-data-pack-cache
+dynamic-resource-pack-cache
+debug
+downloads
+.mixin.out

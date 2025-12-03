@@ -1,0 +1,16 @@
+filename = 'appliedsorting-neo-1.21.1-v1.0.0.jar'
+name = 'Applied Sorting'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '47568647d7bd2a9e99f1795475ad74abaf59238f078c68d66499491976d47dde3d0cdbc4219e90f7d2d299c6c5e4c4f3b7d840aed73489dcff6eff5f895334b3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1vwGom2N/versions/Vh1n4Ve1/appliedsorting-neo-1.21.1-v1.0.0.jar'
+
+[update.modrinth]
+mod-id = '1vwGom2N'
+version = 'Vh1n4Ve1'

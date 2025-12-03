@@ -1,0 +1,16 @@
+filename = 'create_jetpack-forge-5.1.1.jar'
+name = 'Create Jetpack'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'd1193399dfc6bcdc7d40622c113a13e1b40dc6e372558536a83065efccb0e417eb26846d6667b8e6f389212f8efabf71a28f9a4b2f799910ce7598901c9bf365'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/UbFnAd4l/versions/B7vWBL40/create_jetpack-forge-5.1.1.jar'
+
+[update.modrinth]
+mod-id = 'UbFnAd4l'
+version = 'B7vWBL40'

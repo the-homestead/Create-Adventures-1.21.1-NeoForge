@@ -1,0 +1,24 @@
+[
+  {
+    "id": "9bf6f498-7107-40e4-b76a-089e41575e81",
+    "name": "Create",
+    "entries": [
+      {
+        "key": "key.createterminal.open_terminal",
+        "title": "Open Terminal"
+      },
+      {
+        "key": "create.keyinfo.toolbelt",
+        "title": "Access Nearby Toolboxes"
+      },
+      {
+        "key": "hotKey.fxntstorage.toggle_backpack",
+        "title": "Open/Close Backpack (while wearing)"
+      },
+      {
+        "key": "create_mobile_packages.keyinfo.open_portable_stock_ticker",
+        "title": "Open Portable Stock Ticker"
+      }
+    ]
+  }
+]

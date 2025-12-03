@@ -1,0 +1,16 @@
+filename = 'relics-1.21.1-0.11.2.jar'
+name = 'Relics'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = 'd8d8c18750adeda8c9876f8a509b63236b733d9e91b46722d9aef902d6ef9ef05e7b8e75d5fd72c501971ec3d6ba5bdd1a3e5b1abf90ef56f597c9800232468a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OCJRPujW/versions/7BWvf2rt/relics-1.21.1-0.11.2.jar'
+
+[update.modrinth]
+mod-id = 'OCJRPujW'
+version = '7BWvf2rt'
